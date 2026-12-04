@@ -1,6 +1,6 @@
 #pragma once
 
-constexpr const char *BACKEND_URL = "http://147.185.221.217:31926";
+constexpr const char *BACKEND_URL = "http://209.25.140.16:39180";
 
 static const char* EPIC_DOMAINS[] = {
     "ol.epicgames.com",
